@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b16">
+  <meta name="description" content="Pradhan Tourist Dhaba, Gawan–Sambhal Road, Rajhara Salempur. स्वादिष्ट शाकाहारी भोजन और अपनापन।">
+  <title>Pradhan Tourist Dhaba | स्वादिष्ट भोजन और अपनापन</title>
+  <style>
+    :root{
+      --bg:#101b16;--bg2:#17251e;--panel:#1d3026;--gold:#e8bd68;
+      --gold2:#f5d99c;--cream:#fff8eb;--muted:#c9c6b9;--line:rgba(232,189,104,.24);
+      --shadow:0 18px 50px rgba(0,0,0,.28);--radius:22px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--bg);color:var(--cream);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.65}
+    a{color:inherit}
+    .container{width:min(1120px,91%);margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(13,23,18,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav-wrap{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:850;letter-spacing:.04em;color:var(--gold2)}
+    .brand-mark{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:22px;background:linear-gradient(145deg,#314b39,#14251b)}
+    .brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.18em;font-weight:600}
+    .nav-links{display:flex;align-items:center;gap:24px}
+    .nav-links a{text-decoration:none;color:#eee7d8;font-size:14px;transition:.2s}
+    .nav-links a:hover{color:var(--gold)}
+    .nav-cta{padding:10px 16px;border:1px solid var(--gold)!important;border-radius:999px;color:var(--gold2)!important}
+    .menu-btn{display:none;background:none;color:var(--cream);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:20px}
+    .hero{position:relative;overflow:hidden;padding:92px 0 86px;background:radial-gradient(ellipse at 80% 20%,#38513a 0%,transparent 36%),linear-gradient(120deg,#14251b,#101b16 65%)}
+    .hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(232,189,104,.15);border-radius:50%;right:-160px;bottom:-250px;box-shadow:0 0 0 35px rgba(232,189,104,.035),0 0 0 75px rgba(232,189,104,.025)}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:750}
+    .eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}
+    h1{font-family:Georgia,serif;font-size:clamp(44px,6vw,76px);line-height:1.04;margin:18px 0;color:#fff8e9;font-weight:600}
+    h1 span{color:var(--gold)}
+    .hero-copy{font-size:18px;color:#ded9cb;max-width:560px;margin:0 0 26px}
+    .hero-location{color:var(--muted);font-size:14px;margin-top:18px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:999px;text-decoration:none;font-weight:750;border:1px solid transparent;transition:transform .2s,background .2s;cursor:pointer;font:inherit;font-weight:750}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:var(--gold);color:#1b2119;box-shadow:0 8px 24px rgba(232,189,104,.18)}
+    .btn-outline{border-color:var(--line);color:var(--gold2);background:rgba(255,255,255,.025)}
+    .hero-art{min-height:390px;display:grid;place-items:center;position:relative}
+    .food-orbit{width:min(360px,78vw);aspect-ratio:1;border-radius:50%;border:1px solid rgba(232,189,104,.42);display:grid;place-items:center;background:radial-gradient(circle,#344b34 0%,#203527 55%,#14251b 72%);box-shadow:var(--shadow),inset 0 0 55px rgba(232,189,104,.08);position:relative}
+    .food-orbit:before,.food-orbit:after{content:"";position:absolute;border:1px dashed rgba(232,189,104,.35);border-radius:50%;inset:18px}
+    .food-orbit:after{inset:-18px;border-style:solid;opacity:.35}
+    .thali{width:73%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#f7e5bd 0 48%,#d6b77a 49% 53%,#8c6234 54% 57%,#eee0c4 58% 64%,#9a713c 65% 67%,#24382a 68%);display:grid;place-items:center;font-size:clamp(72px,10vw,116px);filter:drop-shadow(0 18px 16px rgba(0,0,0,.35))}
+    .floating-tag{position:absolute;background:#203528;border:1px solid var(--line);padding:10px 15px;border-radius:14px;color:var(--gold2);font-size:13px;box-shadow:var(--shadow)}
+    .tag-one{top:12%;right:-2%}.tag-two{bottom:10%;left:-4%}
+    section{padding:82px 0}
+    .section-head{text-align:center;max-width:700px;margin:0 auto 38px}
+    .kicker{color:var(--gold);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
+    h2{font-family:Georgia,serif;font-size:clamp(32px,4vw,46px);line-height:1.15;margin:9px 0 12px;color:var(--gold2);font-weight:600}
+    .section-head p,.muted{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .about-main{padding:34px;background:linear-gradient(145deg,#20372a,#17271e);border:1px solid var(--line);border-radius:var(--radius)}
+    .about-main p{color:#ded9cb}
+    .feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .feature{padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--bg2)}
+    .feature-icon{font-size:25px}
+    .feature h3{color:var(--gold2);margin:9px 0 5px;font-size:17px}
+    .feature p{margin:0;color:var(--muted);font-size:14px}
+    .menu-section{background:linear-gradient(180deg,#14231a,#101b16)}
+    .menu-shell{max-width:930px;margin:auto;padding:28px;border-radius:var(--radius);background:rgba(29,48,38,.78);border:1px solid var(--line);box-shadow:var(--shadow)}
+    .menu-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+    .search{flex:1;min-width:200px;background:#102018;border:1px solid var(--line);border-radius:999px;padding:12px 17px;color:var(--cream);font:inherit;outline:none}
+    .search:focus{border-color:var(--gold)}
+    .menu-toggle{white-space:nowrap}
+    .menu-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .menu-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 16px;border-radius:14px;background:#14241b;border:1px solid rgba(232,189,104,.14)}
+    .menu-item span{font-weight:650}
+    .menu-item strong{color:var(--gold2);font-size:13px;text-align:right}
+    .menu-note{text-align:center;color:var(--muted);font-size:13px;margin:18px 0 0}
+    .security-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .security-card{padding:28px;border-radius:18px;background:var(--bg2);border:1px solid var(--line)}
+    .security-card h3{color:var(--gold2);margin:10px 0 5px}
+    .security-card p{color:var(--muted);margin:0}
+    .location-card{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding:32px;border-radius:var(--radius);background:linear-gradient(130deg,#20372a,#17251d);border:1px solid var(--line)}
+    .location-card h3{color:var(--gold2);font-family:Georgia,serif;font-size:25px;margin:0 0 8px}
+    .location-card p{color:var(--muted);margin:5px 0}
+    .contact-panel{text-align:center;padding:44px 25px;border-radius:var(--radius);background:radial-gradient(ellipse at top,#314a34,#1b3023 65%);border:1px solid var(--line)}
+    .contact-panel p{color:#ded9cb;max-width:620px;margin:0 auto 22px}
+    .contact-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+    .delivery-note{margin-top:20px!important;color:var(--gold2)!important;font-size:14px}
+    footer{padding:30px 0;background:#0b140f;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:13px}
+    footer strong{display:block;color:var(--gold2);font-size:16px;margin-bottom:5px}
+    .float-wa{position:fixed;right:18px;bottom:18px;z-index:15;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:white;text-decoration:none;font-size:25px;box-shadow:0 8px 25px rgba(0,0,0,.35)}
+    .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:20px}
+    @media(max-width:800px){
+      .hero-grid{grid-template-columns:1fr;text-align:center;gap:20px}
+      .hero-copy{margin-left:auto;margin-right:auto}
+      .actions{justify-content:center}
+      .hero-art{min-height:310px}
+      .about-grid{grid-template-columns:1fr}
+      .location-card{grid-template-columns:1fr;text-align:center}
+      .nav-links{display:none;position:absolute;top:76px;left:0;right:0;padding:18px 5%;background:#101b16;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:14px}
+      .nav-links.open{display:flex}
+      .nav-links a{padding:5px}
+      .menu-btn{display:block}
+    }
+    @media(max-width:560px){
+      section{padding:62px 0}
+      .hero{padding:68px 0 48px}
+      .hero-art{min-height:260px}
+      .food-orbit{width:245px}
+      .tag-one{right:-7%}.tag-two{left:-7%}
+      .menu-shell{padding:17px}
+      .menu-list{grid-template-columns:1fr}
+      .feature-grid,.security-grid{grid-template-columns:1fr}
+      .menu-toolbar{align-items:stretch}
+      .menu-toggle{width:100%}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Pradhan Tourist Dhaba home">
+        <span class="brand-mark">🍽</span>
+        <span>PRADHAN TOURIST DHABA<small>स्वाद • सेवा • अपनापन</small></span>
+      </a>
+      <button class="menu-btn" id="navToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#menu">Menu</a>
+        <a href="#security">Security</a><a href="#location">Location</a><a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Welcome to</div>
+          <h1>Pradhan Tourist <span>Dhaba</span></h1>
+          <p class="hero-copy">स्वादिष्ट भोजन और अपनापन — परिवार और दोस्तों के साथ स्वाद का आनंद लेने के लिए आपका स्वागत है।</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#menu">Explore Menu <span>→</span></a>
+            <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&destination=28.496806,78.458056" target="_blank" rel="noopener">Get Directions ↗</a>
+          </div>
+          <p class="hero-location">📍 Gawan–Sambhal Road, Rajhara Salempur, Uttar Pradesh</p>
+        </div>
+        <div class="hero-art" aria-label="Decorative Indian thali illustration">
+          <div class="food-orbit">
+            <div class="thali">🍛</div>
+            <div class="floating-tag tag-one">🌿 Pure Vegetarian</div>
+            <div class="floating-tag tag-two">❤️ स्वाद और अपनापन</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Our Story</div><h2>आपका अपना धाबा</h2><p>Pradhan Tourist Dhaba में आपका स्वागत है। हमारा उद्देश्य ग्राहकों को स्वादिष्ट भोजन और अच्छा अनुभव देना है।</p></div>
+        <div class="about-grid">
+          <div class="about-main">
+            <div class="kicker">Pradhan Tourist Dhaba</div>
+            <h2>हर प्लेट में स्वाद,<br>हर मुलाकात में अपनापन।</h2>
+            <p>परिवार और दोस्तों के साथ भोजन का आनंद लेने के लिए आपका स्वागत है। हम अपने ग्राहकों का सम्मान और अच्छे व्यवहार के साथ स्वागत करते हैं।</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature"><div class="feature-icon">🍲</div><h3>स्वादिष्ट भोजन</h3><p>आपकी पसंद के लिए अलग-अलग शाकाहारी व्यंजन।</p></article>
+            <article class="feature"><div class="feature-icon">🤝</div><h3>अपनापन भरी सेवा</h3><p>सम्मान, अच्छे व्यवहार और आत्मीय स्वागत के साथ।</p></article>
+            <article class="feature"><div class="feature-icon">📍</div><h3>आसान लोकेशन</h3><p>Gawan–Sambhal Road, Rajhara Salempur.</p></article>
+            <article class="feature"><div class="feature-icon">📹</div><h3>सुरक्षा का ध्यान</h3><p>परिसर में CCTV रिकॉर्डिंग की सुविधा।</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Fresh & Delicious</div><h2>हमारा मेन्यू</h2><p>अपनी पसंद का शाकाहारी व्यंजन खोजें और उपलब्ध दाम देखें।</p></div>
+        <div class="menu-shell">
+          <div class="menu-toolbar">
+            <input class="search" id="menuSearch" type="search" placeholder="🔎 व्यंजन खोजें..." aria-label="Search menu items">
+            <button class="btn btn-primary menu-toggle" id="menuToggle" type="button" aria-expanded="true">मेन्यू छिपाएँ</button>
+          </div>
+          <div class="menu-list" id="menuPanel">
+            <div class="menu-item"><span>दाल तड़का</span><strong>Half ₹80 · Full ₹140</strong></div>
+            <div class="menu-item"><span>अरहर दाल</span><strong>Half ₹70 · Full ₹120</strong></div>
+            <div class="menu-item"><span>उड़द राजमा</span><strong>Half ₹70 · Full ₹120</strong></div>
+            <div class="menu-item"><span>मटर पनीर</span><strong>Half ₹100 · Full ₹150</strong></div>
+            <div class="menu-item"><span>मटर मसाला</span><strong>Half ₹100 · Full ₹150</strong></div>
+            <div class="menu-item"><span>पनीर मसाला</span><strong>Half ₹150 · Full ₹200</strong></div>
+            <div class="menu-item"><span>शाही पनीर</span><strong>Half ₹150 · Full ₹200</strong></div>
+            <div class="menu-item"><span>कढ़ाई पनीर</span><strong>Full ₹200</strong></div>
+            <div class="menu-item"><span>मलाई कोफ्ता</span><strong>Full ₹200</strong></div>
+            <div class="menu-item"><span>आलू दम</span><strong>Half ₹100 · Full ₹150</strong></div>
+            <div class="menu-item"><span>जीरा आलू</span><strong>Half ₹100 · Full ₹150</strong></div>
+            <div class="menu-item"><span>चना मसाला</span><strong>Half ₹100 · Full ₹150</strong></div>
+            <div class="menu-item"><span>सेव भाजी</span><strong>Half ₹100 · Full ₹150</strong></div>
+            <div class="menu-item"><span>सेव मसाला</span><strong>Half ₹100 · Full ₹150</strong></div>
+            <div class="menu-item"><span>लौकी कोफ्ता</span><strong>Half ₹100 · Full ₹150</strong></div>
+          </div>
+          <p class="menu-note">नोट: दाम बदलने पर वेबसाइट में भी अपडेट कर दें।</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="security">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Your Safety Matters</div><h2>Security & CCTV</h2><p>हम अपने ग्राहकों और परिसर की सुरक्षा को महत्व देते हैं।</p></div>
+        <div class="security-grid">
+          <article class="security-card"><div class="feature-icon">📹</div><h3>24×7 CCTV Recording</h3><p>धाबे में सुरक्षा के लिए CCTV कैमरे 24 घंटे रिकॉर्डिंग करते हैं।</p></article>
+          <article class="security-card"><div class="feature-icon">🛡️</div><h3>Customer Safety</h3><p>हम अपने ग्राहकों और परिसर की सुरक्षा को महत्व देते हैं।</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="location">
+      <div class="container">
+        <div class="section-head"><div class="kicker">Visit Us</div><h2>हमारी लोकेशन</h2><p>आइए, Pradhan Tourist Dhaba में आपका स्वागत है।</p></div>
+        <div class="location-card">
+          <div>
+            <h3>Pradhan Tourist Dhaba</h3>
+            <p>📍 Gawan–Sambhal Road, Rajhara Salempur, Uttar Pradesh 244303, India</p>
+            <p>GPS: 28°29'48.5"N 78°27'29.0"E</p>
+            <p>Nearby Landmark: Rajwada Palace</p>
+          </div>
+          <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=28.496806,78.458056" target="_blank" rel="noopener">Open Google Maps ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="kicker">We’re Here to Help</div>
+          <h2>हमसे संपर्क करें</h2>
+          <p>किसी जानकारी या ऑर्डर संबंधी पूछताछ के लिए WhatsApp पर संपर्क करें।</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://wa.me/917830106827" target="_blank" rel="noopener">WhatsApp 1 ↗</a>
+            <a class="btn btn-outline" href="https://wa.me/916395323152" target="_blank" rel="noopener">WhatsApp 2 ↗</a>
+            <a class="btn btn-outline" href="https://wa.me/919761366051" target="_blank" rel="noopener">WhatsApp 3 ↗</a>
+          </div>
+          <p class="delivery-note">🚫 Home Delivery अभी उपलब्ध नहीं है।</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>PRADHAN TOURIST DHABA</strong>
+      Gawan–Sambhal Road, Rajhara Salempur, Uttar Pradesh 244303, India
+      <br>© <span id="year">2026</span> Pradhan Tourist Dhaba. All rights reserved.
+    </div>
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/917830106827" target="_blank" rel="noopener" aria-label="Contact on WhatsApp">✆</a>
+
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', String(open));
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.textContent = '☰';
+      });
+    });
+
+    const menuToggle = document.getElementById('menuToggle');
+    const menuPanel = document.getElementById('menuPanel');
+    const menuSearch = document.getElementById('menuSearch');
+    menuToggle.addEventListener('click', () => {
+      const hidden = menuPanel.hidden;
+      menuPanel.hidden = !hidden;
+      menuToggle.textContent = hidden ? 'मेन्यू छिपाएँ' : 'मेन्यू देखें';
+      menuToggle.setAttribute('aria-expanded', String(hidden));
+      menuSearch.disabled = !hidden;
+    });
+    menuSearch.addEventListener('input', () => {
+      const query = menuSearch.value.trim().toLocaleLowerCase('hi');
+      let visible = 0;
+      menuPanel.querySelectorAll('.menu-item').forEach(item => {
+        const match = item.textContent.toLocaleLowerCase('hi').includes(query);
+        item.style.display = match ? 'flex' : 'none';
+        if (match) visible++;
+      });
+      let empty = menuPanel.querySelector('.empty');
+      if (!visible && !empty) {
+        empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.textContent = 'कोई व्यंजन नहीं मिला।';
+        menuPanel.appendChild(empty);
+      } else if (visible && empty) {
+        empty.remove();
+      }
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
